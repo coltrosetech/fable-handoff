@@ -40,13 +40,48 @@ Living document. One section per shipped milestone; trends updated at each miles
 - Agent fleet: 27 subagent runs (4 research + 1 synthesis + 1 roadmap + 10 write + 10 verify + 1 re-persist), ~1.24M subagent tokens for the write/verify fan-out
 - Notable: pipeline (write→verify per item) avoided barrier idle time; deterministic bash scans replaced several would-be agent runs at near-zero cost
 
+## Milestone: v1.1 — Executable Harness
+
+**Shipped:** 2026-07-07
+**Phases:** 1 | **Plans:** 2
+
+### What Was Built
+
+The v1.0 prompt suite made directly executable in Claude Code: 10 project subagents (`.claude/agents/fable-*.md`), the `/fable-team` coordinator skill, and HARNESS.md — a derived layer with diff-verified content parity to the canonical source documents.
+
+### What Worked
+
+- **Mechanical-conversion framing:** telling converter agents "you are NOT rewriting" plus a self-diff requirement produced 10/10 byte-parity bodies; the one drift (a leftover "same directory" in fable-deepstream, caused by the source using a non-parenthesized phrasing the literal instruction didn't cover) was caught by the independent parity auditor exactly as designed.
+- **Layered verification again:** agent auditors for judgment (is this diff hunk the *permitted* one?) + deterministic scripts for mechanics (YAML parse, name uniqueness, leftover-string grep, heading counts) — each catches what the other misses.
+- **Two-layer architecture (canonical source / derived harness)** with an explicit no-fork regeneration rule keeps the runtime artifacts honest.
+
+### What Was Inefficient
+
+- The literal edit instruction ("replace '(same directory)'") assumed a uniform source phrasing; three sources used variants. Converters handled it by intent, one missed a case. Lesson: for mechanical edits across generated files, specify the *invariant to establish* ("no same-directory references remain") rather than the literal string replacement.
+
+### Patterns Established
+
+- Subagent frontmatter convention: exactly `name` + delegation-ready one-line `description`; tools/model omitted to inherit defaults.
+- Parity audit = strip frontmatter → diff against source → whitelist the single permitted hunk.
+
+### Key Lessons
+
+- Derived artifacts need a stated regeneration rule at creation time, or they fork silently later.
+- State desired invariants, not literal string edits, when instructing mechanical transforms.
+
+### Cost Observations
+
+- Sessions: same session as v1.0
+- Agent fleet: 20 subagent runs (10 convert + 10 parity), ~0.78M subagent tokens
+- Notable: `effort: medium` sufficed for mechanical conversion/audit work — no quality loss vs the session default
+
 ## Cross-Milestone Trends
 
-| Metric | v1.0 |
-|--------|------|
-| Phases / plans | 3 / 6 |
-| Requirements shipped | 22/22 |
-| QA findings surviving to delivery | 0 |
-| Sessions | 1 |
+| Metric | v1.0 | v1.1 |
+|--------|------|------|
+| Phases / plans | 3 / 6 | 1 / 2 |
+| Requirements shipped | 22/22 | 5/5 |
+| QA findings surviving to delivery | 0 | 0 (1 caught pre-delivery) |
+| Sessions | 1 | same session |
 
 *Updated after each milestone completion.*

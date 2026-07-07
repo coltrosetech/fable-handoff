@@ -17,10 +17,11 @@ Any capable LLM, given only these documents, can plan and execute software proje
 - ✓ ORCHESTRATOR.md defines activation order, handoff format, conflict resolution, and a complete COORDINATOR system prompt — Phase 3
 - ✓ Cross-agent interfaces are mutually consistent (every delivery has a matching receipt; 27 interfaces, deterministic mirror scan + 10 independent audits) — Phase 3
 - ✓ Every document is self-contained and context-free (leakage/placeholder scans clean) — Phase 3
+- ✓ Executable Claude Code harness: 10 project subagents in `.claude/agents/` + `/fable-team` coordinator skill + HARNESS.md usage guide, content parity to source documents diff-verified — v1.1
 
 ### Active
 
-- [ ] Executable Claude Code harness (v1.1): 10 project subagents in `.claude/agents/` + `/fable-team` coordinator skill + HARNESS.md usage guide, with content parity to the v1.0 source documents
+(None — between milestones; v2.0 candidates tracked in ROADMAP.md: EXT-01 additional agent prompts)
 
 ### Out of Scope
 
@@ -68,4 +69,4 @@ This document evolves at phase transitions and milestone boundaries.
 4. Update Context with current state
 
 ---
-*Last updated: 2026-07-07 after v1.0 milestone (all 3 phases delivered in one session); v1.1 Executable Harness started same day*
+*Last updated: 2026-07-07 after v1.1 milestone — v1.0 Handoff Suite and v1.1 Executable Harness both shipped in a single session*

@@ -1,10 +1,10 @@
 ---
 gsd_state_version: 1.0
-milestone: v1.0
-milestone_name: milestone
+milestone: v1.1
+milestone_name: Executable Harness
 status: completed
 stopped_at: "Milestone complete — 12/12 deliverables at project root, verified and committed. Next natural step (if the project continues): /gsd-complete-milestone, or v2 extensions (EXT-01 additional agents, EXT-02 executable .claude/agents/ harness)."
-last_updated: "2026-07-07T15:21:23.694Z"
+last_updated: "2026-07-07T15:29:18.352Z"
 last_activity: 2026-07-07
 progress:
   percent: 100
@@ -17,13 +17,13 @@ progress:
 See: .planning/PROJECT.md (updated 2026-07-07)
 
 **Core value:** Any capable LLM, given only these documents, can plan and execute software projects indistinguishably from Fable 5's working style.
-**Current focus:** v1.1 Executable Harness — Phase 4 (Claude Code harness: subagents + coordinator skill + usage guide)
+**Current focus:** Between milestones — v1.0 Handoff Suite and v1.1 Executable Harness both shipped 2026-07-07. Next: `/gsd-new-milestone` when v2.0 Extensions (EXT-01 additional agent prompts) begins.
 
 ## Current Position
 
-Phase: 3 of 3 (Orchestration & Consistency Verification)
+Phase: 4 of 4 (Claude Code Harness)
 Plan: 2 of 2 in current phase
-Status: v1.0 milestone complete
+Status: v1.1 milestone complete
 Last activity: 2026-07-07
 
 Progress: [██████████] 100%
