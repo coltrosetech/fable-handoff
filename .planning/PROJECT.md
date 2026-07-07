@@ -20,7 +20,7 @@ Any capable LLM, given only these documents, can plan and execute software proje
 
 ### Active
 
-(None — milestone complete; v2 candidates tracked in REQUIREMENTS.md)
+- [ ] Executable Claude Code harness (v1.1): 10 project subagents in `.claude/agents/` + `/fable-team` coordinator skill + HARNESS.md usage guide, with content parity to the v1.0 source documents
 
 ### Out of Scope
 
@@ -68,4 +68,4 @@ This document evolves at phase transitions and milestone boundaries.
 4. Update Context with current state
 
 ---
-*Last updated: 2026-07-07 after milestone completion (all 3 phases delivered in one session)*
+*Last updated: 2026-07-07 after v1.0 milestone (all 3 phases delivered in one session); v1.1 Executable Harness started same day*
