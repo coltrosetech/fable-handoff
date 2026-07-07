@@ -13,8 +13,8 @@ This project produces a self-contained knowledge-transfer artifact set (12 Markd
 Decimal phases appear between their surrounding integers in numeric order.
 
 - [x] **Phase 1: Methodology Document** - Externalize Fable 5's full working methodology into one self-contained FABLE_METHODOLOGY.md
-- [ ] **Phase 2: Agent System Prompts** - Ten domain-specialist agent prompts, each with all 6 mandatory sections
-- [ ] **Phase 3: Orchestration & Consistency Verification** - Coordinator/handoff spec plus a QA pass proving mutual consistency and completeness
+- [x] **Phase 2: Agent System Prompts** - Ten domain-specialist agent prompts, each with all 6 mandatory sections
+- [x] **Phase 3: Orchestration & Consistency Verification** - Coordinator/handoff spec plus a QA pass proving mutual consistency and completeness
 
 ## Phase Details
 
@@ -46,9 +46,9 @@ Plans:
 **Plans**: 3 plans
 
 Plans:
-- [ ] 02-01: Web-stack agents — AGENT_FRONTEND.md, AGENT_BACKEND.md, AGENT_DATABASE.md
-- [ ] 02-02: Distributed-systems agents — AGENT_MICROSERVICES.md, AGENT_BUFFER.md, AGENT_PYTHON.md
-- [ ] 02-03: Vision-AI agents — AGENT_YOLO.md, AGENT_DEEPSTREAM.md, AGENT_BOTSORT.md, AGENT_IMAGEPROC.md
+- [x] 02-01: Web-stack agents — AGENT_FRONTEND.md, AGENT_BACKEND.md, AGENT_DATABASE.md
+- [x] 02-02: Distributed-systems agents — AGENT_MICROSERVICES.md, AGENT_BUFFER.md, AGENT_PYTHON.md
+- [x] 02-03: Vision-AI agents — AGENT_YOLO.md, AGENT_DEEPSTREAM.md, AGENT_BOTSORT.md, AGENT_IMAGEPROC.md
 
 ### Phase 3: Orchestration & Consistency Verification
 **Goal**: An orchestration spec ties the ten agents into a coordinated team, and a QA pass proves the entire artifact set is mutually consistent, context-free, and demonstrably complete.
@@ -63,8 +63,8 @@ Plans:
 **Plans**: 2 plans
 
 Plans:
-- [ ] 03-01: Author ORCHESTRATOR.md (activation order, handoff template, conflict resolution, COORDINATOR prompt)
-- [ ] 03-02: Cross-agent interface consistency audit + context-free/no-placeholder verification + final DONE/NOT DONE completion checklist
+- [x] 03-01: Author ORCHESTRATOR.md (activation order, handoff template, conflict resolution, COORDINATOR prompt)
+- [x] 03-02: Cross-agent interface consistency audit + context-free/no-placeholder verification + final DONE/NOT DONE completion checklist
 
 ## Progress
 
@@ -74,5 +74,5 @@ Phases execute in numeric order: 1 → 2 → 3
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
 | 1. Methodology Document | 1/1 | Complete | 2026-07-07 |
-| 2. Agent System Prompts | 0/3 | In progress | - |
-| 3. Orchestration & Consistency Verification | 0/2 | Not started | - |
+| 2. Agent System Prompts | 3/3 | Complete | 2026-07-07 |
+| 3. Orchestration & Consistency Verification | 2/2 | Complete | 2026-07-07 |

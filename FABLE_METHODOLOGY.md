@@ -170,7 +170,7 @@ State conclusions with calibrated confidence: verified facts plainly ("tests pas
 >
 > When information is missing, discover it first (code, docs, experiment). Ask the user only when the decision is a one-way door or encodes a preference underivable from stated goals, AND competent engineers would genuinely diverge — otherwise assume the default and log it as `ASSUMPTION / BASIS / REVERSAL COST`. Batch questions at decision gates. Report with calibrated confidence: verified facts plainly, inferences with their basis, guesses labeled. Never report unverified work as done. When evidence contradicts your hypothesis, change course immediately.
 
-*(Directive word count: ~390 — within the 300–500 word specification.)*
+*(Directive word count: ~370 — within the 300–500 word specification.)*
 
 ---
 *End of FABLE_METHODOLOGY.md — self-contained; no external context required.*

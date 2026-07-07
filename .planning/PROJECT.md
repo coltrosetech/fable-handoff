@@ -12,15 +12,15 @@ Any capable LLM, given only these documents, can plan and execute software proje
 
 ### Validated
 
-(None yet — ship to validate)
+- ✓ FABLE_METHODOLOGY.md documents the full working methodology (project-start steps, planning criteria, coding principles, uncertainty behavior, distilled directive) — Phase 1
+- ✓ 10 standalone agent system prompts (Frontend, Backend, Database, Microservices, Buffer, Python, YOLO, DeepStream, BotSORT, Image Processing), each with 6 mandatory sections — Phase 2
+- ✓ ORCHESTRATOR.md defines activation order, handoff format, conflict resolution, and a complete COORDINATOR system prompt — Phase 3
+- ✓ Cross-agent interfaces are mutually consistent (every delivery has a matching receipt; 27 interfaces, deterministic mirror scan + 10 independent audits) — Phase 3
+- ✓ Every document is self-contained and context-free (leakage/placeholder scans clean) — Phase 3
 
 ### Active
 
-- [ ] FABLE_METHODOLOGY.md documents the full working methodology (project-start steps, planning criteria, coding principles, uncertainty behavior, distilled directive)
-- [ ] 10 standalone agent system prompts (Frontend, Backend, Database, Microservices, Buffer, Python, YOLO, DeepStream, BotSORT, Image Processing), each with 6 mandatory sections
-- [ ] ORCHESTRATOR.md defines activation order, handoff format, conflict resolution, and a complete COORDINATOR system prompt
-- [ ] Cross-agent interfaces are mutually consistent (every delivery has a matching receipt)
-- [ ] Every document is self-contained and context-free
+(None — milestone complete; v2 candidates tracked in REQUIREMENTS.md)
 
 ### Out of Scope
 
@@ -46,9 +46,9 @@ Any capable LLM, given only these documents, can plan and execute software proje
 
 | Decision | Rationale | Outcome |
 |----------|-----------|---------|
-| Produce deliverables in this session, not defer to phase execution | Spec mandates completion today with a hard checklist; deferring violates the contract | — Pending |
-| Canonical interface matrix authored centrally, injected into each agent prompt | Only way to guarantee mutual consistency of receives/delivers across 10 independently-written prompts | — Pending |
-| Version-agnostic framework guidance + "verify current docs" directives inside prompts | Prompts must outlive any single model's knowledge cutoff | — Pending |
+| Produce deliverables in this session, not defer to phase execution | Spec mandates completion today with a hard checklist; deferring violates the contract | ✓ Good |
+| Canonical interface matrix authored centrally, injected into each agent prompt | Only way to guarantee mutual consistency of receives/delivers across 10 independently-written prompts | ✓ Good — 0 interface findings across 10 independent audits |
+| Version-agnostic framework guidance + "verify current docs" directives inside prompts | Prompts must outlive any single model's knowledge cutoff | ✓ Good |
 
 ## Evolution
 
@@ -68,4 +68,4 @@ This document evolves at phase transitions and milestone boundaries.
 4. Update Context with current state
 
 ---
-*Last updated: 2026-07-07 after initialization*
+*Last updated: 2026-07-07 after milestone completion (all 3 phases delivered in one session)*
