@@ -17,7 +17,7 @@ progress:
 See: .planning/PROJECT.md (updated 2026-07-07)
 
 **Core value:** Any capable LLM, given only these documents, can plan and execute software projects indistinguishably from Fable 5's working style.
-**Current focus:** Between milestones — v1.0 Handoff Suite and v1.1 Executable Harness both shipped 2026-07-07. Next: `/gsd-new-milestone` when v2.0 Extensions (EXT-01 additional agent prompts) begins.
+**Current focus:** v2.0 Search Visibility Agents — Phase 5 (SEO/GEO/ASO sub-team: live research → prompts → matrix extension → harness). Scope set by user 2026-07-07: evidence-based search-surfacing system, explicitly non-superficial.
 
 ## Current Position
 

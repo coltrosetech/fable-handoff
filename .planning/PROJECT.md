@@ -21,7 +21,7 @@ Any capable LLM, given only these documents, can plan and execute software proje
 
 ### Active
 
-(None — between milestones; v2.0 candidates tracked in ROADMAP.md: EXT-01 additional agent prompts)
+- [ ] Search-visibility sub-team (v2.0): AGENT_SEO.md, AGENT_GEO.md, AGENT_ASO.md to the same six-section contract, grounded in dated 2026 live research, matrix-integrated (13-file mirror consistency), harness-executable — with audit-before-prescribe and evidence-classed recommendations enforced in the prompts (user constraint: no superficial authoring, no superficial analysis)
 
 ### Out of Scope
 
