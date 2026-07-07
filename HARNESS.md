@@ -38,6 +38,9 @@ The main session becomes COORDINATOR: Wave-0 intake (goal sentence, constraints,
 | fable-deepstream | AGENT_DEEPSTREAM.md | GPU video pipelines |
 | fable-botsort | AGENT_BOTSORT.md | Multi-object tracking, ReID |
 | fable-imageproc | AGENT_IMAGEPROC.md | Preprocessing, augmentation, calibration, datasets |
+| fable-seo | AGENT_SEO.md | Technical/on-page SEO, crawl and indexing policy, structured data, CWV budgets |
+| fable-geo | AGENT_GEO.md | Generative engine optimization: AI answer-engine visibility and citations |
+| fable-aso | AGENT_ASO.md | App store optimization: store search, listing experiments, ratings, attribution |
 
 Coordinator: `/fable-team` skill (derived from the COORDINATOR prompt in `ORCHESTRATOR.md` §5).
 

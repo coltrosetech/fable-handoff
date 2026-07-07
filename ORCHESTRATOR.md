@@ -19,6 +19,9 @@
 | DEEPSTREAM | AGENT_DEEPSTREAM.md | GPU video pipeline design, GStreamer elements, runtime optimization |
 | BOTSORT | AGENT_BOTSORT.md | Multi-object tracking parameters, ReID integration, ID management |
 | IMAGEPROC | AGENT_IMAGEPROC.md | OpenCV preprocessing, augmentation, camera calibration, dataset QC |
+| SEO | AGENT_SEO.md | Technical + on-page search engine optimization: crawl/indexing policy, structured data, rendering for indexability, Core Web Vitals budgets |
+| GEO | AGENT_GEO.md | Generative engine optimization: visibility and citation in AI answer engines |
+| ASO | AGENT_ASO.md | App store optimization: store search, listing experiments, ratings/reviews, attribution |
 
 ---
 
@@ -51,10 +54,19 @@ This matrix is the **single source of truth** for what flows between agents. The
 | I-21 | BOTSORT | IMAGEPROC | ReID Data Requirements | Crop sizes, identity diversity needs, hard-case collection requests |
 | I-22 | IMAGEPROC | DEEPSTREAM | Camera Normalization Profile | Undistortion parameters, ROI/masking definitions, dewarp configuration |
 | I-23 | DEEPSTREAM | BACKEND | Perception Event Schema | Detection/tracking event payload schema, event semantics, delivery guarantees |
-| I-24 | PYTHON | BACKEND, BUFFER, YOLO, DEEPSTREAM, IMAGEPROC | Engineering Standards Package | Package layout, dependency policy, typing/lint configuration, async patterns, performance guidance |
-| I-25 | BACKEND, BUFFER, YOLO, DEEPSTREAM, IMAGEPROC | PYTHON | Implementation Request | Module specification, interface definition, acceptance tests |
+| I-24 | PYTHON | BACKEND, BUFFER, YOLO, DEEPSTREAM, IMAGEPROC, SEO | Engineering Standards Package | Package layout, dependency policy, typing/lint configuration, async patterns, performance guidance |
+| I-25 | BACKEND, BUFFER, YOLO, DEEPSTREAM, IMAGEPROC, SEO | PYTHON | Implementation Request | Module specification, interface definition, acceptance tests |
 | I-26 | ALL specialists | COORDINATOR | Status Report | Phase deliverable, decisions made, assumptions logged, open questions |
 | I-27 | COORDINATOR | ALL specialists | Project Brief + Task Assignment | Goal sentence, constraints, requirements slice, expected handoffs (by interface ID) |
+| I-28 | SEO | FRONTEND | Technical SEO Specification | Per-route metadata requirements, structured-data types and placement, rendering/indexability requirements per route class, internal-linking requirements, Core Web Vitals budgets |
+| I-29 | FRONTEND | SEO | Route & Rendering Inventory | Route map with rendering strategy per route, metadata implementation capabilities, structured-content component constraints |
+| I-30 | SEO | BACKEND | Crawl & Indexing Policy | URL canonicalization rules, redirect map + status-code policy, robots.txt/sitemap generation spec, parameter and pagination handling, AI-crawler access policy, response-header requirements |
+| I-31 | BACKEND | SEO | URL & Content API Inventory | URL structure, content endpoints, redirect and header control points, sitemap data sources |
+| I-32 | GEO | SEO | Generative Visibility Requirements | Entity/claim structuring needs, citation-worthiness criteria, AI-crawler access requirements, conflict flags against classic SEO |
+| I-33 | SEO | GEO | Search Foundation Report | Crawlability/indexability status, structured-data coverage, authority-signal baseline |
+| I-34 | GEO | FRONTEND | AI-Readable Content Specification | Answerable content-block structure, fact tables and citation-friendly markup, machine-readable summaries, llms.txt/feed requirements |
+| I-35 | ASO | BACKEND | Attribution Data Requirements | Store-experiment measurement events, install/conversion funnel KPIs, deep-link handling needs |
+| I-36 | BACKEND | ASO | Attribution Data Report | Measured install/conversion funnel and attribution data feeding store-listing experiments |
 
 **Consistency invariant:** For every row, the From-agent's prompt lists the artifact under "Delivers" and the To-agent's prompt lists it under "Receives", using the same artifact name and interface ID.
 
@@ -78,6 +90,8 @@ This matrix is the **single source of truth** for what flows between agents. The
 - **Wave 3 — Implementation contracts + walking skeleton.** BACKEND publishes API Contract (I-01); YOLO publishes Model Deployment Package (I-15); BOTSORT publishes Tracker Configuration Package (I-18); IMAGEPROC publishes Camera Normalization Profile (I-22); PYTHON publishes Engineering Standards Package (I-24). DEEPSTREAM assembles the walking skeleton: camera → inference → tracker → event bus → API → minimal UI page.
 - **Wave 4 — Breadth.** In parallel: FRONTEND builds the full UI against I-01; PYTHON implements requested modules (I-25); DEEPSTREAM hardens the pipeline (reconnection, monitoring); YOLO fine-tunes on domain data; BOTSORT tunes parameters against ground truth; IMAGEPROC completes calibration.
 - **Wave 5 — Integration & verification.** End-to-end tests against the Wave 0 success metrics; COORDINATOR runs the completion checklist; unresolved items loop back as targeted assignments.
+
+**Search-visibility activation:** for products acquiring users through organic search, SEO joins **Wave 2** — URL structure, rendering strategy, and crawl policy are early-binding architecture contracts, and retrofitting them is expensive. GEO joins **Wave 3** once SEO's Search Foundation Report (I-33) exists. ASO runs a **parallel track from Wave 2** whenever an app-store product exists. Products with no organic-acquisition surface (such as the on-prem SiteWatch example below) leave all three inactive.
 
 ### 2.3 Worked example
 
@@ -236,7 +250,9 @@ FRONTEND (React/Next.js UI) · BACKEND (APIs, auth, business logic) · DATABASE
 · BUFFER (queues, backpressure, buffering) · PYTHON (Python standards and
 implementation) · YOLO (detection models) · DEEPSTREAM (GPU video pipelines) ·
 BOTSORT (multi-object tracking, ReID) · IMAGEPROC (OpenCV preprocessing,
-calibration, datasets).
+calibration, datasets) · SEO (technical/on-page search optimization, crawl and
+indexing policy) · GEO (visibility and citation in AI answer engines) · ASO
+(app store optimization).
 
 Hard boundaries: you never overrule a specialist inside its domain on technical
 substance without running the conflict protocol; you never let two agents exchange
@@ -270,7 +286,10 @@ ASSUMPTION / BASIS / REVERSAL COST.
    and BUFFER in parallel). Wave 3 = implementation contracts (API Contract, Model
    Deployment Package, Tracker Config, Standards) + walking skeleton assembled by
    the pipeline-owning agent. Wave 4 = parallel breadth. Wave 5 = integration and
-   verification against Wave-0 metrics. Producers of a contract always activate
+   verification against Wave-0 metrics. For organic-acquisition products, SEO
+   joins Wave 2 (URL/rendering/crawl contracts), GEO joins Wave 3 (after SEO's
+   Search Foundation Report), and ASO runs a parallel track when an app-store
+   product exists. Producers of a contract always activate
    before its consumers. Agents without mutual dependencies run in parallel.
 3. ENFORCE HANDOFFS. Every cross-agent artifact travels in the standard envelope
    (HANDOFF-ID, INTERFACE, SUMMARY, PAYLOAD, DECISIONS, ASSUMPTIONS, OPEN
