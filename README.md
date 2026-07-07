@@ -1,6 +1,10 @@
 # Fable Handoff — Methodology & Multi-Agent Infrastructure
 
-A self-contained knowledge-transfer suite that externalizes a complete software-engineering methodology into **16 specialist agent system prompts + 1 coordinator protocol**, runnable directly in Claude Code or portable to any LLM harness. Produced 2026-07-07; every fast-decaying fact inside is dated and paired with a verify-at-time-of-use directive.
+[![validate-suite](https://github.com/coltrosetech/fable-handoff/actions/workflows/validate.yml/badge.svg)](https://github.com/coltrosetech/fable-handoff/actions/workflows/validate.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Agents](https://img.shields.io/badge/agents-16%20specialists%20%2B%20coordinator-blue)](#the-roster)
+
+A self-contained knowledge-transfer suite that externalizes a complete software-engineering methodology into **16 specialist agent system prompts + 1 coordinator protocol**, runnable directly in Claude Code or portable to any LLM harness. Produced 2026-07; every fast-decaying fact inside is dated and paired with a verify-at-time-of-use directive.
 
 ## What's inside
 
@@ -41,7 +45,7 @@ The main session becomes COORDINATOR: Wave-0 intake (goal sentence, constraints,
 
 ## Design guarantees
 
-- **Interface consistency:** every cross-agent artifact appears in the canonical matrix and in exactly its two endpoint prompts — proven by per-file literal audits plus a deterministic ID-mirror scan at every change.
+- **Interface consistency:** every cross-agent artifact appears in the canonical matrix and in exactly its two endpoint prompts — enforced in CI by `scripts/validate_suite.py` (matrix mirror, six-section contract, harness parity, hygiene) on every push and pull request.
 - **Anti-superficiality (search/platform agents):** named **Currency Protocol** (live-source verification + `[MEASURED]/[OFFICIAL]/[STUDY]/[INDUSTRY]` evidence classes + dating) and **audit-before-prescribe** (recommendations without system-specific findings are defects) are enforced in the prompts, with domain hard refusals (no ranking promises; single-run AI-visibility checks are not evidence; no deploy without tested rollback; no absolute "secure" sign-off).
 - **Version durability:** durable procedures in the decision trees; perishable facts marked "as of 2026-07" with named re-verification sources. Dated research corpora live in `.planning/research/` (v2: SEO/GEO/ASO/measurement/code-patterns; v3: DevOps/Mobile/Security).
 - **Provenance:** full GSD project history in `.planning/` (milestones v1.0 → v2.1, retrospectives, requirement traceability); every deliverable adversarially verified before delivery.
@@ -49,5 +53,11 @@ The main session becomes COORDINATOR: Wave-0 intake (goal sentence, constraints,
 ## Editing rules
 
 1. `ORCHESTRATOR.md` §1 is the single source of truth for interfaces — change it first, then update both endpoint prompts (source **and** harness copies).
-2. Source `AGENT_*.md` files are canonical; regenerate `.claude/agents/` counterparts after any edit (frontmatter + preamble path adaptation only — bodies stay byte-identical).
+2. Source `AGENT_*.md` files are canonical; regenerate `.claude/agents/` counterparts after any edit (frontmatter + preamble path adaptation only — bodies stay byte-identical from `## ROLE` onward).
 3. Never leave a perishable fact undated or without a verify directive.
+
+Run `python3 scripts/validate_suite.py` before committing — CI rejects violations. Full rules: [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## Contributing & License
+
+Contributions welcome — start with [CONTRIBUTING.md](CONTRIBUTING.md) and the issue templates (bug report / agent-interface proposal). Release history: [CHANGELOG.md](CHANGELOG.md). Licensed under the [MIT License](LICENSE).
