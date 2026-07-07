@@ -6,6 +6,7 @@
 - ✅ **v1.1 Executable Harness** — Phase 4 (shipped 2026-07-07)
 - ✅ **v2.0 Search Visibility Agents** — Phase 5 (shipped 2026-07-07)
 - ✅ **v2.1 Platform Agents & Final Packaging** — Phases 6-7 (shipped 2026-07-08)
+- ✅ **v2.2 Public Release** — Phase 8 (shipped 2026-07-08: license, CI validator, community infra, GitHub publish)
 
 ## Phases
 
@@ -48,6 +49,15 @@ Full details: `.planning/milestones/v2.1-ROADMAP.md`
 
 </details>
 
+<details>
+<summary>✅ v2.2 Public Release (Phase 8) — SHIPPED 2026-07-08</summary>
+
+- [x] Phase 8: Public Release (1/1 plan) — completed 2026-07-08
+
+Full details: `.planning/milestones/v2.2-ROADMAP.md`
+
+</details>
+
 ## Progress
 
 | Phase | Milestone | Plans Complete | Status | Completed |
@@ -59,3 +69,4 @@ Full details: `.planning/milestones/v2.1-ROADMAP.md`
 | 5. Search Visibility Agents | v2.0 | 3/3 | Complete | 2026-07-07 |
 | 6. Platform Agents | v2.1 | 2/2 | Complete | 2026-07-08 |
 | 7. Packaging & Final QA | v2.1 | 1/1 | Complete | 2026-07-08 |
+| 8. Public Release | v2.2 | 1/1 | Complete | 2026-07-08 |

@@ -140,13 +140,35 @@ Roster completed under a hard end-of-access deadline: AGENT_DEVOPS/MOBILE/SECURI
 - Sessions: same session as v1.0–v2.0
 - Agent fleet: 12 subagent runs (3 research-embedded writers + 3 verifiers + 3 converters + 3 parity), ~0.72M subagent tokens
 
+## Milestone: v2.2 — Public Release
+
+**Shipped:** 2026-07-08
+**Phases:** 1 | **Plans:** 1
+
+### What Was Built
+
+GitHub product infrastructure: MIT license, product README, CONTRIBUTING, CHANGELOG, issue/PR templates, and `scripts/validate_suite.py` wired into GitHub Actions — the suite's manually-proven invariants became a deterministic CI gate.
+
+### What Worked
+
+- **Verification-by-execution:** instead of another LLM review pass, the release's quality gate was writing the validator and making it pass — it immediately caught a real edge (generated CLAUDE.md quoting a forbidden phrase), proving both the tool and the exclusion rationale.
+- **Invariants designed earlier paid out:** because mirror/parity/section rules were kept mechanical from v1.0 on, encoding them as ~200 lines of Python was trivial.
+
+### Key Lessons
+
+- A prompt suite becomes maintainable open source the moment its consistency rules are executable; documentation-only rules decay with contributor turnover.
+
+### Cost Observations
+
+- Sessions: same session; no subagents — authored and tested inline (validator run replaced agent verification).
+
 ## Cross-Milestone Trends
 
-| Metric | v1.0 | v1.1 | v2.0 | v2.1 |
-|--------|------|------|------|------|
-| Phases / plans | 3 / 6 | 1 / 2 | 1 / 3 | 2 / 3 |
-| Requirements shipped | 22/22 | 5/5 | 8/8 | 9/9 |
-| QA findings surviving to delivery | 0 | 0 (1 caught pre-delivery) | 0 | 0 |
-| Sessions | 1 | same session | same session | same session |
+| Metric | v1.0 | v1.1 | v2.0 | v2.1 | v2.2 |
+|--------|------|------|------|------|------|
+| Phases / plans | 3 / 6 | 1 / 2 | 1 / 3 | 2 / 3 | 1 / 1 |
+| Requirements shipped | 22/22 | 5/5 | 8/8 | 9/9 | 7/7 |
+| QA findings surviving to delivery | 0 | 0 (1 caught pre-delivery) | 0 | 0 | 0 |
+| Sessions | 1 | same session | same session | same session | same session |
 
 *Updated after each milestone completion.*

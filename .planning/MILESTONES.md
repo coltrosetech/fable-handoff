@@ -1,5 +1,28 @@
 # Milestones
 
+## v2.2 Public Release (Shipped: 2026-07-08)
+
+**Phases completed:** 1 phase (Phase 8), 1 plan
+
+**Delivered:** The suite as a public GitHub product: MIT license, product README (badges, contributing/license links), CONTRIBUTING.md (matrix-first/mirror/parity/durability rules + new-agent recipe), CHANGELOG.md, community issue/PR templates, and — the centerpiece — `scripts/validate_suite.py` turning the suite's invariants into a CI gate (GitHub Actions on every push/PR).
+
+**Key accomplishments:**
+
+- The validator deterministically re-proves in one command what the session proved with ~60 agent audits: 16 agents, 52 canonical interfaces mirrored, six-section contract, harness frontmatter + body parity from `## ROLE` onward, hygiene clean — external contributions can no longer silently break consistency
+- First real catch on first run: generated CLAUDE.md legitimately *quotes* a forbidden placeholder phrase — scoped exclusion added with rationale in-code
+- Pre-publish audit: no secrets/keys in tracked files or history; git identity matches the GitHub account
+- Published to GitHub with full history and all tags
+
+**Stats:**
+- Requirements: 7/7 v2.2 complete (REL-01..07)
+- Timeline: 2026-07-08, same session
+
+**Archived:**
+- `.planning/milestones/v2.2-ROADMAP.md`
+- `.planning/milestones/v2.2-REQUIREMENTS.md`
+
+---
+
 ## v2.1 Platform Agents & Final Packaging (Shipped: 2026-07-08)
 
 **Phases completed:** 2 phases (6-7), 3 plans (executed inline under the end-of-access deadline; user directive: everything remaining, highest quality, zero sloppiness)
@@ -15,11 +38,13 @@
 - README.md ships the suite as a product: two-layer architecture, 16-agent roster by sub-team, quick start, design guarantees, editing rules
 
 **Stats:**
+
 - Requirements: 9/9 v2.1 complete (PLAT-01..06, PACK-01..03)
 - Timeline: same session (completed 2026-07-08, minutes after v2.0)
 - Production: 3 research-embedded writers + 3 adversarial verifiers + 3 converters + 3 parity verifiers; matrix extension, README, and roster updates authored directly by the orchestrating session
 
 **Archived:**
+
 - `.planning/milestones/v2.1-ROADMAP.md`
 - `.planning/milestones/v2.1-REQUIREMENTS.md`
 

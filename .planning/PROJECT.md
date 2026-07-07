@@ -20,6 +20,7 @@ Any capable LLM, given only these documents, can plan and execute software proje
 - ✓ Executable Claude Code harness: project subagents in `.claude/agents/` + `/fable-team` coordinator skill + HARNESS.md usage guide, content parity to source documents diff-verified — v1.1
 - ✓ Search-visibility sub-team: AGENT_SEO/GEO/ASO to the six-section contract, grounded in five dated 2026 live-research snapshots, matrix-integrated (I-28…I-36, 13-file mirror consistency), harness-executable, with Currency Protocol + audit-before-prescribe + evidence-classed recommendations enforced in the prompts — v2.0
 - ✓ Platform sub-team: AGENT_DEVOPS/MOBILE/SECURITY with embedded live research (v3 notes), matrix I-37…I-52 (16-file mirror), harness = 16 subagents, README packaging, suite-wide final QA zero findings — v2.1
+- ✓ Public release: MIT license, product README, CONTRIBUTING/CHANGELOG, community templates, CI validator (`scripts/validate_suite.py` + GitHub Actions) enforcing all suite invariants, published to github.com/coltrosetech/fable-handoff with full history and tags — v2.2
 
 ### Active
 
@@ -71,4 +72,4 @@ This document evolves at phase transitions and milestone boundaries.
 4. Update Context with current state
 
 ---
-*Last updated: 2026-07-08 after v2.1 milestone — v1.0 through v2.1 all shipped in a single session; roster complete at 16 specialists + coordinator (52-interface canonical matrix)*
+*Last updated: 2026-07-08 after v2.2 milestone — v1.0 through v2.2 all shipped in a single session; suite public at github.com/coltrosetech/fable-handoff*
