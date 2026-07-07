@@ -17,11 +17,12 @@ Any capable LLM, given only these documents, can plan and execute software proje
 - ✓ ORCHESTRATOR.md defines activation order, handoff format, conflict resolution, and a complete COORDINATOR system prompt — Phase 3
 - ✓ Cross-agent interfaces are mutually consistent (every delivery has a matching receipt; 27 interfaces, deterministic mirror scan + 10 independent audits) — Phase 3
 - ✓ Every document is self-contained and context-free (leakage/placeholder scans clean) — Phase 3
-- ✓ Executable Claude Code harness: 10 project subagents in `.claude/agents/` + `/fable-team` coordinator skill + HARNESS.md usage guide, content parity to source documents diff-verified — v1.1
+- ✓ Executable Claude Code harness: project subagents in `.claude/agents/` + `/fable-team` coordinator skill + HARNESS.md usage guide, content parity to source documents diff-verified — v1.1
+- ✓ Search-visibility sub-team: AGENT_SEO/GEO/ASO to the six-section contract, grounded in five dated 2026 live-research snapshots, matrix-integrated (I-28…I-36, 13-file mirror consistency), harness-executable (13 subagents), with Currency Protocol + audit-before-prescribe + evidence-classed recommendations enforced in the prompts — v2.0
 
 ### Active
 
-- [ ] Search-visibility sub-team (v2.0): AGENT_SEO.md, AGENT_GEO.md, AGENT_ASO.md to the same six-section contract, grounded in dated 2026 live research, matrix-integrated (13-file mirror consistency), harness-executable — with audit-before-prescribe and evidence-classed recommendations enforced in the prompts (user constraint: no superficial authoring, no superficial analysis)
+(None — between milestones; v2.1 candidates tracked in ROADMAP.md: DevOps, Mobile, Security agent prompts)
 
 ### Out of Scope
 
@@ -69,4 +70,4 @@ This document evolves at phase transitions and milestone boundaries.
 4. Update Context with current state
 
 ---
-*Last updated: 2026-07-07 after v1.1 milestone — v1.0 Handoff Suite and v1.1 Executable Harness both shipped in a single session*
+*Last updated: 2026-07-07 after v2.0 milestone — v1.0, v1.1, and v2.0 all shipped in a single session; roster now 13 specialists + coordinator*

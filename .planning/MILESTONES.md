@@ -1,5 +1,30 @@
 # Milestones
 
+## v2.0 Search Visibility Agents (Shipped: 2026-07-07)
+
+**Phases completed:** 1 phase (Phase 5), 3 plans (executed inline; user-directed scope: evidence-based SEO/GEO/ASO system, explicitly non-superficial)
+
+**Delivered:** A search-visibility specialist sub-team — AGENT_SEO.md (388 lines), AGENT_GEO.md (265), AGENT_ASO.md (272) — grounded in five live-researched, evidence-classed 2026 snapshots; canonical matrix extended I-28…I-36 with 13-file mirror consistency; harness grown to 13 subagents + updated `/fable-team` coordinator.
+
+**Key accomplishments:**
+
+- Five dated research snapshots (`.planning/research/v2/`: SEO, GEO, ASO, MEASUREMENT, CODE-PATTERNS) produced via live web research with [OFFICIAL]/[STUDY]/[INDUSTRY]/[SPECULATION] evidence classes — including catches that prove the method (two viral SEO folklore claims contradicted by official docs; ASA popularity-score break; llms.txt reality check; "no major AI crawler renders JS" as the load-bearing invariant)
+- Anti-superficiality engineered into the prompts as named mechanisms: **Currency Protocol** (live-source verification + evidence-class tagging + dating, per agent) and **Audit-before-prescribe** (ordered current-state audit mandatory before any recommendation; generic advice declared a defect)
+- Honesty constraints as hard refusals: never promise rankings (SEO), never treat single-run AI-visibility checks as evidence (GEO), never present modeled keyword volumes as store truth (ASO); shared "cannot prove" ledger from measurement research
+- Canonical matrix extended (I-28…I-36: SEO↔FRONTEND/BACKEND/GEO, GEO↔FRONTEND, ASO↔BACKEND; SEO added to PYTHON's I-24/I-25 sets) — mirrored across sources AND harness copies; wave activation updated (SEO Wave 2, GEO Wave 3, ASO parallel)
+- All three prompts passed adversarial verification (research cross-check included) with zero findings; harness parity conversion zero findings (invariant-based instruction, applying the v1.1 retrospective lesson)
+
+**Stats:**
+- Requirements: 8/8 v2.0 complete (SRCH-01..08)
+- Timeline: same day (2026-07-07)
+- Production: 5 researchers + 3 writers + 3 adversarial verifiers + 3 converters + 3 parity verifiers (orchestrated); matrix extension and roster updates authored directly by the orchestrating session
+
+**Archived:**
+- `.planning/milestones/v2.0-ROADMAP.md`
+- `.planning/milestones/v2.0-REQUIREMENTS.md`
+
+---
+
 ## v1.1 Executable Harness (Shipped: 2026-07-07)
 
 **Phases completed:** 1 phase (Phase 4), 2 plans (executed inline in the same session as v1.0)

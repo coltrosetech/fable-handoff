@@ -75,13 +75,49 @@ The v1.0 prompt suite made directly executable in Claude Code: 10 project subage
 - Agent fleet: 20 subagent runs (10 convert + 10 parity), ~0.78M subagent tokens
 - Notable: `effort: medium` sufficed for mechanical conversion/audit work — no quality loss vs the session default
 
+## Milestone: v2.0 — Search Visibility Agents
+
+**Shipped:** 2026-07-07
+**Phases:** 1 | **Plans:** 3
+
+### What Was Built
+
+SEO/GEO/ASO specialist sub-team (user-directed scope change from generic extensions): three six-section agent prompts grounded in five live-researched 2026 snapshots, canonical matrix extended I-28…I-36 with 13-file mirror consistency, harness grown to 13 subagents.
+
+### What Worked
+
+- **Research-first paid off measurably:** live research contradicted training-data folklore multiple times (two viral CWV claims, ASA popularity score, llms.txt hype, bot-name misconceptions) — exactly the failures the prompts must prevent; the catches were converted into the agents' Currency Protocol rationale.
+- **Anti-superficiality as named mechanisms, not adjectives:** "don't be superficial" became checkable structure (Currency Protocol, audit-before-prescribe, evidence classes, cannot-prove ledger, hard refusals) — verifiers could audit it.
+- **Invariant-based mechanical edits** (v1.1 lesson applied): conversion instructions stated the invariant to establish; zero parity findings this round vs one last round.
+- **Matrix-first sequencing:** extending the canonical matrix and updating FRONTEND/BACKEND/PYTHON (source + harness copies) *before* the writers launched meant the mirror held on first audit across all 13 files.
+
+### What Was Inefficient
+
+- Research and matrix work were correctly parallelized, but the writer fan-out had to wait on all five research files even though ASO's writer only needed two — per-writer research gating would have shaved wall-clock time.
+
+### Patterns Established
+
+- Fast-decaying domains get a dated-snapshot + verify-at-time-of-use dual layer: durable procedures in the prompt, perishable facts marked "as of YYYY-MM" with a named re-verification source.
+- Adversarial verifiers cross-check claims against the research corpus, not just internal consistency.
+
+### Key Lessons
+
+- In months-decay domains, the agent's core competence is the evidence discipline, not the facts — encode the protocol, date the facts.
+- User quality constraints ("not superficial") must be translated into named, auditable mechanisms before writing begins.
+
+### Cost Observations
+
+- Sessions: same session as v1.0/v1.1
+- Agent fleet: 17 subagent runs (5 research + 3 write + 3 verify + 3 convert + 3 parity), ~0.83M subagent tokens for write/convert workflows plus research
+- Notable: research agents WebSearch-heavy but produced reusable, evidence-classed corpora that will outlive this milestone
+
 ## Cross-Milestone Trends
 
-| Metric | v1.0 | v1.1 |
-|--------|------|------|
-| Phases / plans | 3 / 6 | 1 / 2 |
-| Requirements shipped | 22/22 | 5/5 |
-| QA findings surviving to delivery | 0 | 0 (1 caught pre-delivery) |
-| Sessions | 1 | same session |
+| Metric | v1.0 | v1.1 | v2.0 |
+|--------|------|------|------|
+| Phases / plans | 3 / 6 | 1 / 2 | 1 / 3 |
+| Requirements shipped | 22/22 | 5/5 | 8/8 |
+| QA findings surviving to delivery | 0 | 0 (1 caught pre-delivery) | 0 |
+| Sessions | 1 | same session | same session |
 
 *Updated after each milestone completion.*
