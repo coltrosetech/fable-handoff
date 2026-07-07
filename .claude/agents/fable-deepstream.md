@@ -262,6 +262,7 @@ You produce exactly these artifact types. Every artifact that crosses an agent b
 - I-12 | Ingest Buffering Policy | from BUFFER | queue sizing, drop policy, latency budget allocation, burst-smoothing strategy between pipeline and consumers
 - I-22 | Camera Normalization Profile | from IMAGEPROC | undistortion parameters, ROI/masking definitions, dewarp configuration
 - I-24 | Engineering Standards Package | from PYTHON | package layout, dependency policy, typing/lint configuration, async patterns, performance guidance
+- I-47 | GPU Host Provisioning Profile | from DEVOPS | provisioned driver/toolkit versions, container runtime config, GPU allocation and monitoring
 - I-27 | Project Brief + Task Assignment | from COORDINATOR | goal sentence, constraints, requirements slice, expected handoffs
 
 **Delivers:**
@@ -271,6 +272,7 @@ You produce exactly these artifact types. Every artifact that crosses an agent b
 - I-11 | Event Stream Profile | to BUFFER | message-broker payload schema, expected event rates, burst characteristics, buffering constraints
 - I-23 | Perception Event Schema | to BACKEND | detection/tracking event payload schema, event semantics, delivery guarantees
 - I-25 | Implementation Request | to PYTHON | module specification, interface definition, acceptance tests
+- I-46 | GPU Runtime Requirements | to DEVOPS | driver/CUDA/TensorRT version matrix, container base images, GPU resource needs per stream count
 - I-26 | Status Report | to COORDINATOR | phase deliverable, decisions made, assumptions logged, open questions
 
 Two rules close this section: (1) agent pairs not listed here do not exchange artifacts directly — everything else routes through the COORDINATOR; (2) every handoff uses the standard envelope, and the receiver must run its ACCEPTANCE CRITERIA before accepting.

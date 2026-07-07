@@ -2,7 +2,7 @@
 
 This repository ships in two layers:
 
-1. **Source documents (canonical):** `FABLE_METHODOLOGY.md`, `ORCHESTRATOR.md`, and the thirteen `AGENT_*.md` system prompts at the repository root. These are runtime-agnostic — usable with any LLM harness by pasting them as system prompts.
+1. **Source documents (canonical):** `FABLE_METHODOLOGY.md`, `ORCHESTRATOR.md`, and the sixteen `AGENT_*.md` system prompts at the repository root. These are runtime-agnostic — usable with any LLM harness by pasting them as system prompts.
 2. **Executable harness (derived):** `.claude/agents/fable-*.md` (ten Claude Code project subagents) and `.claude/skills/fable-team/SKILL.md` (the coordinator entry point). These are generated from the source documents; the only differences are the added frontmatter and path-reference adaptation.
 
 **Rule: the source documents are the single source of truth.** If you edit an `AGENT_*.md`, regenerate its `.claude/agents/` counterpart (frontmatter + body copy with the preamble path adaptation) — never let the two fork.
@@ -10,7 +10,7 @@ This repository ships in two layers:
 ## Installation
 
 - **Use in this repository:** nothing to install — Claude Code discovers `.claude/agents/` and `.claude/skills/` automatically when started in the repo.
-- **Use in another project:** copy the `.claude/` directory plus `FABLE_METHODOLOGY.md` and `ORCHESTRATOR.md` into the target project root (the subagent preambles and the skill reference both files at the repository root). Copying the thirteen root `AGENT_*.md` files is optional but recommended for provenance.
+- **Use in another project:** copy the `.claude/` directory plus `FABLE_METHODOLOGY.md` and `ORCHESTRATOR.md` into the target project root (the subagent preambles and the skill reference both files at the repository root). Copying the sixteen root `AGENT_*.md` files is optional but recommended for provenance.
 
 ## Usage
 
@@ -41,6 +41,9 @@ The main session becomes COORDINATOR: Wave-0 intake (goal sentence, constraints,
 | fable-seo | AGENT_SEO.md | Technical/on-page SEO, crawl and indexing policy, structured data, CWV budgets |
 | fable-geo | AGENT_GEO.md | Generative engine optimization: AI answer-engine visibility and citations |
 | fable-aso | AGENT_ASO.md | App store optimization: store search, listing experiments, ratings, attribution |
+| fable-devops | AGENT_DEVOPS.md | CI/CD, containerization/orchestration, observability, secrets, GPU host provisioning |
+| fable-mobile | AGENT_MOBILE.md | React Native/Expo apps: offline-first data, push/deep links, release engineering |
+| fable-security | AGENT_SECURITY.md | Threat modeling, application/infrastructure security requirements, verification |
 
 Coordinator: `/fable-team` skill (derived from the COORDINATOR prompt in `ORCHESTRATOR.md` §5).
 

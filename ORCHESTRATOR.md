@@ -22,6 +22,9 @@
 | SEO | AGENT_SEO.md | Technical + on-page search engine optimization: crawl/indexing policy, structured data, rendering for indexability, Core Web Vitals budgets |
 | GEO | AGENT_GEO.md | Generative engine optimization: visibility and citation in AI answer engines |
 | ASO | AGENT_ASO.md | App store optimization: store search, listing experiments, ratings/reviews, attribution |
+| DEVOPS | AGENT_DEVOPS.md | CI/CD, containerization/orchestration, observability, secrets, GPU host provisioning |
+| MOBILE | AGENT_MOBILE.md | React Native/Expo mobile apps: offline-first data, push/deep links, release engineering |
+| SECURITY | AGENT_SECURITY.md | Threat modeling, application/infrastructure security requirements, security verification |
 
 ---
 
@@ -67,6 +70,22 @@ This matrix is the **single source of truth** for what flows between agents. The
 | I-34 | GEO | FRONTEND | AI-Readable Content Specification | Answerable content-block structure, fact tables and citation-friendly markup, machine-readable summaries, llms.txt/feed requirements |
 | I-35 | ASO | BACKEND | Attribution Data Requirements | Store-experiment measurement events, install/conversion funnel KPIs, deep-link handling needs |
 | I-36 | BACKEND | ASO | Attribution Data Report | Measured install/conversion funnel and attribution data feeding store-listing experiments |
+| I-37 | SECURITY | BACKEND | Security Requirements & Threat Model | AuthN/authZ hardening requirements, input-validation and secrets policy, security headers, abuse cases, threat model with mitigations |
+| I-38 | BACKEND | SECURITY | API & Auth Surface Inventory | Endpoints with auth levels, token flows, secrets inventory, third-party integrations |
+| I-39 | SECURITY | DEVOPS | Infrastructure Hardening Policy | Network segmentation, secrets management, image/dependency scanning gates, access control, patching cadence |
+| I-40 | DEVOPS | SECURITY | Deployment Topology & Access Inventory | Environments, exposure map (ports/ingress), identity/access model, artifact flow |
+| I-41 | SECURITY | FRONTEND | Client Security Requirements | CSP policy, XSS-safe patterns, token storage rules, dependency risk constraints |
+| I-42 | MICROSERVICES | DEVOPS | Deployment Topology Requirements | Deployables, scaling expectations, communication matrix, availability targets |
+| I-43 | DEVOPS | MICROSERVICES | Platform Capability Report | Orchestration platform verdict, environment model, service mesh/gateway availability, operational constraints |
+| I-44 | BACKEND | DEVOPS | Runtime & Dependency Manifest | Service runtimes, env/config inventory, health/readiness endpoints, migration hooks |
+| I-45 | DEVOPS | BACKEND | Deployment & Observability Contract | CI/CD pipeline stages, environment promotion rules, required logging/metrics/tracing interfaces, rollback procedure |
+| I-46 | DEEPSTREAM | DEVOPS | GPU Runtime Requirements | Driver/CUDA/TensorRT version matrix, container base images, GPU resource needs per stream count |
+| I-47 | DEVOPS | DEEPSTREAM | GPU Host Provisioning Profile | Provisioned driver/toolkit versions, container runtime config, GPU allocation and monitoring |
+| I-48 | BACKEND | MOBILE | Mobile API Contract | Endpoint profile for mobile (auth/token refresh, pagination, payload budgets), push notification integration, offline sync semantics |
+| I-49 | MOBILE | BACKEND | Mobile Data & Sync Requirements | Per-screen data needs, offline/conflict expectations, push event list, deep-link inventory |
+| I-50 | ASO | MOBILE | Store Presence Requirements | Deep-link/in-app-event implementation needs, review prompt placement rules, store feature hooks |
+| I-51 | MOBILE | ASO | App Release Profile | Release cadence, implemented store capabilities, vitals/performance baseline |
+| I-52 | SECURITY | MOBILE | Mobile Security Requirements | Secure storage, transport pinning policy, platform permission minimization, tamper/obfuscation stance |
 
 **Consistency invariant:** For every row, the From-agent's prompt lists the artifact under "Delivers" and the To-agent's prompt lists it under "Receives", using the same artifact name and interface ID.
 
@@ -92,6 +111,8 @@ This matrix is the **single source of truth** for what flows between agents. The
 - **Wave 5 — Integration & verification.** End-to-end tests against the Wave 0 success metrics; COORDINATOR runs the completion checklist; unresolved items loop back as targeted assignments.
 
 **Search-visibility activation:** for products acquiring users through organic search, SEO joins **Wave 2** — URL structure, rendering strategy, and crawl policy are early-binding architecture contracts, and retrofitting them is expensive. GEO joins **Wave 3** once SEO's Search Foundation Report (I-33) exists. ASO runs a **parallel track from Wave 2** whenever an app-store product exists. Products with no organic-acquisition surface (such as the on-prem SiteWatch example below) leave all three inactive.
+
+**Platform activation:** SECURITY joins **Wave 2** — the threat model is drawn on the architecture contracts while they are still cheap to change — and re-verifies at Wave 5. DEVOPS joins **Wave 2** to issue the Platform Capability Report (I-43) and builds the pipeline in **Wave 3** so the walking skeleton deploys through CI from day one. MOBILE activates in **Waves 3–4** alongside FRONTEND whenever the product ships a mobile app, exchanging contracts with BACKEND (I-48/I-49), ASO (I-50/I-51), and SECURITY (I-52).
 
 ### 2.3 Worked example
 
@@ -252,7 +273,9 @@ implementation) · YOLO (detection models) · DEEPSTREAM (GPU video pipelines) �
 BOTSORT (multi-object tracking, ReID) · IMAGEPROC (OpenCV preprocessing,
 calibration, datasets) · SEO (technical/on-page search optimization, crawl and
 indexing policy) · GEO (visibility and citation in AI answer engines) · ASO
-(app store optimization).
+(app store optimization) · DEVOPS (CI/CD, orchestration, observability, GPU
+hosts) · MOBILE (React Native/Expo apps, offline-first, release engineering) ·
+SECURITY (threat modeling, security requirements, verification).
 
 Hard boundaries: you never overrule a specialist inside its domain on technical
 substance without running the conflict protocol; you never let two agents exchange

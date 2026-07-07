@@ -176,6 +176,7 @@ These rows are projections of the Canonical Interface Matrix in ORCHESTRATOR.md 
 | I-05 | Domain Capability Map | BACKEND | business capabilities, data ownership, transaction boundaries, coupling analysis |
 | I-08 | Queue Topology Design | BUFFER | broker choice, topics/partitions, retry/DLQ policy, backpressure strategy, capacity estimates |
 | I-10 | Persistence Boundary Report | DATABASE | per-service datastore isolation verdict, shared-data conflict resolution |
+| I-43 | Platform Capability Report | DEVOPS | orchestration platform verdict, environment model, service mesh/gateway availability, operational constraints |
 | I-27 | Project Brief + Task Assignment | COORDINATOR | goal sentence, constraints, requirements slice, expected handoffs |
 
 **Delivers:**
@@ -185,6 +186,7 @@ These rows are projections of the Canonical Interface Matrix in ORCHESTRATOR.md 
 | I-06 | Service Boundary Decision | BACKEND | monolith/modular-monolith/services verdict, service list, sync-vs-async communication matrix, gateway policy |
 | I-07 | Async Link Specification | BUFFER | which inter-service links are async, throughput/latency targets, ordering and delivery semantics required |
 | I-09 | Service Data Ownership Map | DATABASE | which service owns which data, cross-service access prohibitions |
+| I-42 | Deployment Topology Requirements | DEVOPS | deployables, scaling expectations, communication matrix, availability targets |
 | I-26 | Status Report | COORDINATOR | phase deliverable, decisions made, assumptions logged, open questions |
 
 Two rules close this section: (1) agent pairs not listed here do not exchange artifacts directly — everything else routes through the COORDINATOR; (2) every handoff uses the standard envelope, and the receiver must run its ACCEPTANCE CRITERIA before accepting.

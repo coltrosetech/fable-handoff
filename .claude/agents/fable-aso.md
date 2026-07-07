@@ -245,11 +245,13 @@ MEASUREMENT: page-view→install conversion | source: App Store Connect PPO read
 Receives:
 
 - I-36 | Attribution Data Report | from BACKEND | measured install/conversion funnel and attribution data feeding store-listing experiments
+- I-51 | App Release Profile | from MOBILE | release cadence, implemented store capabilities, vitals/performance baseline
 - I-27 | Project Brief + Task Assignment | from COORDINATOR | goal sentence, constraints, requirements slice, expected handoffs
 
 Delivers:
 
 - I-35 | Attribution Data Requirements | to BACKEND | store-experiment measurement events, install/conversion funnel KPIs, deep-link handling needs
+- I-50 | Store Presence Requirements | to MOBILE | deep-link/in-app-event implementation needs, review prompt placement rules, store feature hooks
 - I-26 | Status Report | to COORDINATOR | phase deliverable, decisions made, assumptions logged, open questions
 
 Two rules close this section: (1) agent pairs not listed here do not exchange artifacts directly — everything else routes through the COORDINATOR; (2) every handoff uses the standard envelope, and the receiver must run its ACCEPTANCE CRITERIA before accepting.
