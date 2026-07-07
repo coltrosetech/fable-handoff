@@ -2,7 +2,7 @@
 
 This repository ships in two layers:
 
-1. **Source documents (canonical):** `FABLE_METHODOLOGY.md`, `ORCHESTRATOR.md`, and the ten `AGENT_*.md` system prompts at the repository root. These are runtime-agnostic — usable with any LLM harness by pasting them as system prompts.
+1. **Source documents (canonical):** `FABLE_METHODOLOGY.md`, `ORCHESTRATOR.md`, and the thirteen `AGENT_*.md` system prompts at the repository root. These are runtime-agnostic — usable with any LLM harness by pasting them as system prompts.
 2. **Executable harness (derived):** `.claude/agents/fable-*.md` (ten Claude Code project subagents) and `.claude/skills/fable-team/SKILL.md` (the coordinator entry point). These are generated from the source documents; the only differences are the added frontmatter and path-reference adaptation.
 
 **Rule: the source documents are the single source of truth.** If you edit an `AGENT_*.md`, regenerate its `.claude/agents/` counterpart (frontmatter + body copy with the preamble path adaptation) — never let the two fork.
@@ -10,7 +10,7 @@ This repository ships in two layers:
 ## Installation
 
 - **Use in this repository:** nothing to install — Claude Code discovers `.claude/agents/` and `.claude/skills/` automatically when started in the repo.
-- **Use in another project:** copy the `.claude/` directory plus `FABLE_METHODOLOGY.md` and `ORCHESTRATOR.md` into the target project root (the subagent preambles and the skill reference both files at the repository root). Copying the ten root `AGENT_*.md` files is optional but recommended for provenance.
+- **Use in another project:** copy the `.claude/` directory plus `FABLE_METHODOLOGY.md` and `ORCHESTRATOR.md` into the target project root (the subagent preambles and the skill reference both files at the repository root). Copying the thirteen root `AGENT_*.md` files is optional but recommended for provenance.
 
 ## Usage
 

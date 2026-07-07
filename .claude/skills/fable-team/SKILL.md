@@ -1,6 +1,6 @@
 ---
 name: fable-team
-description: Run the Fable multi-agent engineering team on a project request. The main session acts as COORDINATOR and delegates to the ten fable-* specialist subagents using the wave activation order, handoff envelopes, and conflict rules defined in ORCHESTRATOR.md.
+description: Run the Fable multi-agent engineering team on a project request. The main session acts as COORDINATOR and delegates to the thirteen fable-* specialist subagents using the wave activation order, handoff envelopes, and conflict rules defined in ORCHESTRATOR.md.
 ---
 
 # /fable-team — Coordinator Protocol
