@@ -1,5 +1,30 @@
 # Milestones
 
+## v2.1 Platform Agents & Final Packaging (Shipped: 2026-07-08)
+
+**Phases completed:** 2 phases (6-7), 3 plans (executed inline under the end-of-access deadline; user directive: everything remaining, highest quality, zero sloppiness)
+
+**Delivered:** The roster completed with the platform sub-team — AGENT_DEVOPS.md (244 lines), AGENT_MOBILE.md (255), AGENT_SECURITY.md (340) — with embedded live research (`.planning/research/v3/`); canonical matrix extended I-37…I-52 with 16-file mirror consistency; harness grown to 16 subagents; README.md packaging; suite-wide final QA.
+
+**Key accomplishments:**
+
+- Writers ran their own focused live verification before writing (K8s/GitOps/OTel/secrets-tooling state; RN/Expo + OTA store-policy boundaries; OWASP web/API/LLM revisions + supply-chain patterns) — dated notes with evidence classes in `.planning/research/v3/`
+- Currency Protocol + audit-before-prescribe extended to all three; domain hard refusals: no deploy without tested rollback (DEVOPS), no screen without defined offline behavior (MOBILE), no absolute "secure" sign-off — residual-risk statements only (SECURITY)
+- Matrix I-37…I-52 wired the new agents into BACKEND/FRONTEND/MICROSERVICES/DEEPSTREAM/ASO (source + harness copies), including the GPU-host loop (DEEPSTREAM↔DEVOPS I-46/I-47) and the mobile-store loop (MOBILE↔ASO I-50/I-51) that closes ASO's previously one-sided store interface
+- Zero findings across 3 adversarial prompt audits and 3 parity audits; deterministic sweep: 52 interfaces all mirrored in exactly their two endpoint files, 17/17 harness YAML valid, zero stale references
+- README.md ships the suite as a product: two-layer architecture, 16-agent roster by sub-team, quick start, design guarantees, editing rules
+
+**Stats:**
+- Requirements: 9/9 v2.1 complete (PLAT-01..06, PACK-01..03)
+- Timeline: same session (completed 2026-07-08, minutes after v2.0)
+- Production: 3 research-embedded writers + 3 adversarial verifiers + 3 converters + 3 parity verifiers; matrix extension, README, and roster updates authored directly by the orchestrating session
+
+**Archived:**
+- `.planning/milestones/v2.1-ROADMAP.md`
+- `.planning/milestones/v2.1-REQUIREMENTS.md`
+
+---
+
 ## v2.0 Search Visibility Agents (Shipped: 2026-07-07)
 
 **Phases completed:** 1 phase (Phase 5), 3 plans (executed inline; user-directed scope: evidence-based SEO/GEO/ASO system, explicitly non-superficial)
@@ -15,11 +40,13 @@
 - All three prompts passed adversarial verification (research cross-check included) with zero findings; harness parity conversion zero findings (invariant-based instruction, applying the v1.1 retrospective lesson)
 
 **Stats:**
+
 - Requirements: 8/8 v2.0 complete (SRCH-01..08)
 - Timeline: same day (2026-07-07)
 - Production: 5 researchers + 3 writers + 3 adversarial verifiers + 3 converters + 3 parity verifiers (orchestrated); matrix extension and roster updates authored directly by the orchestrating session
 
 **Archived:**
+
 - `.planning/milestones/v2.0-ROADMAP.md`
 - `.planning/milestones/v2.0-REQUIREMENTS.md`
 

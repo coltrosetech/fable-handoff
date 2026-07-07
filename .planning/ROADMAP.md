@@ -5,7 +5,7 @@
 - ✅ **v1.0 Handoff Suite** — Phases 1-3 (shipped 2026-07-07)
 - ✅ **v1.1 Executable Harness** — Phase 4 (shipped 2026-07-07)
 - ✅ **v2.0 Search Visibility Agents** — Phase 5 (shipped 2026-07-07)
-- 🚧 **v2.1 Platform Agents & Final Packaging** — Phases 6-7 (in progress: DEVOPS/MOBILE/SECURITY + README/final QA)
+- ✅ **v2.1 Platform Agents & Final Packaging** — Phases 6-7 (shipped 2026-07-08)
 
 ## Phases
 
@@ -38,6 +38,16 @@ Full details: `.planning/milestones/v2.0-ROADMAP.md`
 
 </details>
 
+<details>
+<summary>✅ v2.1 Platform Agents & Final Packaging (Phases 6-7) — SHIPPED 2026-07-08</summary>
+
+- [x] Phase 6: Platform Agents (2/2 plans) — completed 2026-07-08
+- [x] Phase 7: Packaging & Final QA (1/1 plan) — completed 2026-07-08
+
+Full details: `.planning/milestones/v2.1-ROADMAP.md`
+
+</details>
+
 ## Progress
 
 | Phase | Milestone | Plans Complete | Status | Completed |
@@ -47,5 +57,5 @@ Full details: `.planning/milestones/v2.0-ROADMAP.md`
 | 3. Orchestration & Consistency Verification | v1.0 | 2/2 | Complete | 2026-07-07 |
 | 4. Claude Code Harness | v1.1 | 2/2 | Complete | 2026-07-07 |
 | 5. Search Visibility Agents | v2.0 | 3/3 | Complete | 2026-07-07 |
-| 6. Platform Agents | v2.1 | 0/2 | In progress | - |
-| 7. Packaging & Final QA | v2.1 | 0/1 | Not started | - |
+| 6. Platform Agents | v2.1 | 2/2 | Complete | 2026-07-08 |
+| 7. Packaging & Final QA | v2.1 | 1/1 | Complete | 2026-07-08 |

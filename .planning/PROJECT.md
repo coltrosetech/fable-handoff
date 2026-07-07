@@ -18,11 +18,12 @@ Any capable LLM, given only these documents, can plan and execute software proje
 - ✓ Cross-agent interfaces are mutually consistent (every delivery has a matching receipt; 27 interfaces, deterministic mirror scan + 10 independent audits) — Phase 3
 - ✓ Every document is self-contained and context-free (leakage/placeholder scans clean) — Phase 3
 - ✓ Executable Claude Code harness: project subagents in `.claude/agents/` + `/fable-team` coordinator skill + HARNESS.md usage guide, content parity to source documents diff-verified — v1.1
-- ✓ Search-visibility sub-team: AGENT_SEO/GEO/ASO to the six-section contract, grounded in five dated 2026 live-research snapshots, matrix-integrated (I-28…I-36, 13-file mirror consistency), harness-executable (13 subagents), with Currency Protocol + audit-before-prescribe + evidence-classed recommendations enforced in the prompts — v2.0
+- ✓ Search-visibility sub-team: AGENT_SEO/GEO/ASO to the six-section contract, grounded in five dated 2026 live-research snapshots, matrix-integrated (I-28…I-36, 13-file mirror consistency), harness-executable, with Currency Protocol + audit-before-prescribe + evidence-classed recommendations enforced in the prompts — v2.0
+- ✓ Platform sub-team: AGENT_DEVOPS/MOBILE/SECURITY with embedded live research (v3 notes), matrix I-37…I-52 (16-file mirror), harness = 16 subagents, README packaging, suite-wide final QA zero findings — v2.1
 
 ### Active
 
-(None — between milestones; v2.1 candidates tracked in ROADMAP.md: DevOps, Mobile, Security agent prompts)
+(None — suite complete: 16 specialists + coordinator, v1.0 → v2.1 all shipped. Future candidates only if the portfolio demands them: Data-Engineering, QA-automation agents.)
 
 ### Out of Scope
 
@@ -70,4 +71,4 @@ This document evolves at phase transitions and milestone boundaries.
 4. Update Context with current state
 
 ---
-*Last updated: 2026-07-07 after v2.0 milestone — v1.0, v1.1, and v2.0 all shipped in a single session; roster now 13 specialists + coordinator*
+*Last updated: 2026-07-08 after v2.1 milestone — v1.0 through v2.1 all shipped in a single session; roster complete at 16 specialists + coordinator (52-interface canonical matrix)*

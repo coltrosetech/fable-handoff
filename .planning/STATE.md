@@ -1,10 +1,10 @@
 ---
 gsd_state_version: 1.0
-milestone: v2.0
-milestone_name: Search Visibility Agents
+milestone: v1.0
+milestone_name: milestone
 status: completed
 stopped_at: "Milestone complete — 12/12 deliverables at project root, verified and committed. Next natural step (if the project continues): /gsd-complete-milestone, or v2 extensions (EXT-01 additional agents, EXT-02 executable .claude/agents/ harness)."
-last_updated: "2026-07-07T16:10:17.188Z"
+last_updated: "2026-07-07T21:03:54.097Z"
 last_activity: 2026-07-07
 progress:
   percent: 100
@@ -17,7 +17,7 @@ progress:
 See: .planning/PROJECT.md (updated 2026-07-07)
 
 **Core value:** Any capable LLM, given only these documents, can plan and execute software projects indistinguishably from Fable 5's working style.
-**Current focus:** Between milestones — v1.0, v1.1, v2.0 all shipped 2026-07-07. Roster: 13 specialists + coordinator. Next: `/gsd-new-milestone` when v2.1 Extensions (DevOps/Mobile/Security) begins.
+**Current focus:** SUITE COMPLETE — v1.0 through v2.1 all shipped (2026-07-07/08). Roster: 16 specialists + coordinator, canonical matrix I-01…I-52, harness executable via `/fable-team`. No active milestone; future candidates (Data-Engineering, QA-automation agents) only if the portfolio demands them.
 
 ## Current Position
 

@@ -111,13 +111,42 @@ SEO/GEO/ASO specialist sub-team (user-directed scope change from generic extensi
 - Agent fleet: 17 subagent runs (5 research + 3 write + 3 verify + 3 convert + 3 parity), ~0.83M subagent tokens for write/convert workflows plus research
 - Notable: research agents WebSearch-heavy but produced reusable, evidence-classed corpora that will outlive this milestone
 
+## Milestone: v2.1 — Platform Agents & Final Packaging
+
+**Shipped:** 2026-07-08
+**Phases:** 2 | **Plans:** 3
+
+### What Was Built
+
+Roster completed under a hard end-of-access deadline: AGENT_DEVOPS/MOBILE/SECURITY (research-embedded writers), matrix I-37…I-52 (16-file mirror), harness at 16 subagents, README packaging, suite-wide final QA.
+
+### What Worked
+
+- **Research embedded in writers** (deadline adaptation): instead of a separate research fan-out, each writer ran focused live verification then wrote — halved wall-clock with no measured quality loss (verifiers cross-checked prompts against the notes; zero findings).
+- **Launch-longest-first ordering:** the writer workflow launched before any bookkeeping; matrix edits, README, and GSD records were done in its shadow. Near-zero idle time.
+- **Pattern reuse at speed:** third run of the write→verify and convert→parity pipelines executed flawlessly under time pressure because the contracts (six sections, verbatim rows, invariant-based conversion) were already proven.
+
+### What Was Inefficient
+
+- A shell working-directory reset caused one command batch to run against the wrong repo (caught immediately via git status; stray dirs removed). Lesson: after any session interruption, re-anchor with `pwd` before compound commands.
+
+### Key Lessons
+
+- Deadline pressure is absorbed by structure, not by cutting verification: the fixed contracts let speed come from parallelism while QA stayed at full strength.
+- Embedded research is the right shape when domains are moderately perishable and writer count is small; separate fan-out remains right for high-perishability domains needing depth (v2.0).
+
+### Cost Observations
+
+- Sessions: same session as v1.0–v2.0
+- Agent fleet: 12 subagent runs (3 research-embedded writers + 3 verifiers + 3 converters + 3 parity), ~0.72M subagent tokens
+
 ## Cross-Milestone Trends
 
-| Metric | v1.0 | v1.1 | v2.0 |
-|--------|------|------|------|
-| Phases / plans | 3 / 6 | 1 / 2 | 1 / 3 |
-| Requirements shipped | 22/22 | 5/5 | 8/8 |
-| QA findings surviving to delivery | 0 | 0 (1 caught pre-delivery) | 0 |
-| Sessions | 1 | same session | same session |
+| Metric | v1.0 | v1.1 | v2.0 | v2.1 |
+|--------|------|------|------|------|
+| Phases / plans | 3 / 6 | 1 / 2 | 1 / 3 | 2 / 3 |
+| Requirements shipped | 22/22 | 5/5 | 8/8 | 9/9 |
+| QA findings surviving to delivery | 0 | 0 (1 caught pre-delivery) | 0 | 0 |
+| Sessions | 1 | same session | same session | same session |
 
 *Updated after each milestone completion.*
